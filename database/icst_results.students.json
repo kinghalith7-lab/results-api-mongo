@@ -1,0 +1,42 @@
+[{
+  "_id": {
+    "$oid": "6b33925a946fe86ed722ae55"
+  },
+  "name": "Nimali",
+  "marks": 78,
+  "moduleCode": "HDIT 12103",
+  "semester": 2
+},
+{
+  "_id": {
+    "$oid": "6b33925a946fe86ed722ae56"
+  },
+  "name": "Kavin",
+  "marks": 64,
+  "moduleCode": "HDIT 12103",
+  "semester": 2
+},
+{
+  "_id": {
+    "$oid": "6b33925a946fe86ed722ae57"
+  },
+  "name": "Fathima",
+  "marks": 91,
+  "moduleCode": "HDIT 12103",
+  "semester": 2
+},
+{
+  "_id": {
+    "$oid": "6b33f45941a8b4ee2cc559ae"
+  },
+  "name": "Dilani",
+  "marks": 95,
+  "moduleCode": "HDIT 12103",
+  "createdAt": {
+    "$date": "2026-12-29T17:56:41.449Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-29T17:56:41.449Z"
+  },
+  "__v": 0
+}]
